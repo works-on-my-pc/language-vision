@@ -1,0 +1,8 @@
+<resources>
+    <string name="lesson_hint_idle">Point at an everyday object</string>
+    <string name="lesson_hint_searching">Looking for objects…</string>
+    <string name="lesson_hint_checking">Checking what’s in view…</string>
+    <string name="lesson_hint_named">Try pointing at something new</string>
+    <string name="replay_slow">Repeat slowly</string>
+    <string name="replay_slow_compact">Slowly</string>
+</resources>

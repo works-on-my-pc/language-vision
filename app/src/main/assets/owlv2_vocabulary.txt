@@ -1,0 +1,26 @@
+alarm clock|alarm clock|el despertador|le réveil
+backpack|backpack|la mochila|le sac à dos
+calculator|calculator|la calculadora|la calculatrice
+camera|camera|la cámara|l’appareil photo
+candle|candle|la vela|la bougie
+computer monitor|computer monitor|el monitor|l’écran d’ordinateur
+door|door|la puerta|la porte
+drawer|drawer|el cajón|le tiroir
+drinking straw|drinking straw|la pajita|la paille
+headphones|headphones|los auriculares|le casque audio
+helmet|helmet|el casco|le casque
+kettle|kettle|el hervidor|la bouilloire
+ladder|ladder|la escalera de mano|l’échelle
+lamp|lamp|la lámpara|la lampe
+mug|mug|la taza|la grande tasse
+pen|pen|el bolígrafo|le stylo
+pillow|pillow|la almohada|l’oreiller
+plate|plate|el plato|l’assiette
+power plugs and sockets|electrical outlet|el enchufe|la prise électrique
+screwdriver|screwdriver|el destornillador|le tournevis
+table|table|la mesa|la table
+toothbrush|toothbrush|el cepillo de dientes|la brosse à dents
+towel|towel|la toalla|la serviette
+watch|watch|el reloj de pulsera|la montre
+window|window|la ventana|la fenêtre
+wrench|wrench|la llave inglesa|la clé

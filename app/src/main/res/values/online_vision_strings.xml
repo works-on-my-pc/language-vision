@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="online_vision_off">Online descriptions off</string>
+    <string name="online_vision_endpoint_required">Online endpoint needed. Naming objects on this device.</string>
+    <string name="online_vision_enabled">Online descriptions enabled</string>
+    <string name="online_vision_checking">Checking online descriptions…</string>
+    <string name="online_vision_available">Online descriptions available</string>
+    <string name="online_vision_unavailable">Online descriptions unavailable. Naming objects on this device.</string>
+    <string name="online_vision_set_url">Set URL</string>
+    <string name="online_vision_offline">Offline</string>
+    <string name="online_vision_snapshot_consent">Send snapshots for Gemini descriptions</string>
+    <string name="online_vision_snapshot_disclosure">Camera snapshots go to %1$s. The included Gemini adapter sends them to Google Gemini. Custom adapters control how snapshots are processed and where they are sent.</string>
+    <string name="online_vision_missing_destination">Add an Online Vision endpoint in Advanced settings. Object naming stays on this phone.</string>
+    <string name="http_adapter_disclosure">Live camera frames go to your selected HTTP object or action adapter.</string>
+</resources>

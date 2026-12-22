@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.LanguageVision" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#D7FA7B</item>
+        <item name="android:alertDialogTheme">@style/Theme.LanguageVision.Dialog</item>
+        <item name="android:colorBackground">#131714</item>
+        <item name="android:windowBackground">#131714</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:navigationBarColor">#131714</item>
+        <item name="android:statusBarColor">#131714</item>
+    </style>
+    <style name="Theme.LanguageVision.Dialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#D7FA7B</item>
+        <item name="android:colorBackgroundFloating">#242e26</item>
+    </style>
+</resources>
